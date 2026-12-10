@@ -2,9 +2,9 @@
   "schema": 1,
   "chainId": 8453,
   "contract": "0x2C4Bd5B2a48a76f288d7F2DB23aFD3a03b9E7cD2",
-  "generatedAt": "2026-12-10T03:46:52.247Z",
-  "throughBlock": 68414578,
-  "throughTimestamp": "2026-12-10T03:28:11.000Z",
+  "generatedAt": "2026-12-10T04:19:24.128Z",
+  "throughBlock": 68424034,
+  "throughTimestamp": "2026-12-10T03:59:42.000Z",
   "definitions": {
     "activeStakers": "Distinct wallets with positive stake across all pools, including nonprofit bootstrap stakes.",
     "totalStaked": "OBN currently staked across all pools.",
