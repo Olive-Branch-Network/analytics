@@ -1,0 +1,135 @@
+name: Daily analytics
+
+# Reads finalized Base history once a day and publishes two files to the `data` branch:
+# analytics.json (the chart data the sites read) and state.json (the worker's checkpoint).
+# Nothing is merged into `main`, no pull request is opened and no transaction is sent.
+on:
+  schedule:
+    - cron: '41 7 * * *'
+  workflow_dispatch:
+
+# Each job asks for exactly what it needs.
+permissions: {}
+
+concurrency:
+  group: daily-analytics
+  cancel-in-progress: false
+
+jobs:
+  # Runs the worker and its dependencies with a read-only token.
+  index:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    env:
+      ANALYTICS_STATE_DIR: ${{ github.workspace }}/.analytics-data
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - name: Restore the checkpoint from the data branch
+        id: restore
+        shell: bash
+        run: |
+          mkdir -p "$ANALYTICS_STATE_DIR"
+          status=0
+          git ls-remote --exit-code --heads origin data > /dev/null || status=$?
+          if [ "$status" -eq 2 ]; then
+            # No data branch yet: the worker rebuilds from the contract's deployment block.
+            echo '::warning::No data branch found. Rebuilding history from the deployment block; this takes many runs.'
+            exit 0
+          fi
+          # Any other failure is a failed read, not a missing branch: stop instead of rebuilding.
+          if [ "$status" -ne 0 ]; then exit "$status"; fi
+          git fetch --depth 1 origin data
+          git show FETCH_HEAD:state.json > "$ANALYTICS_STATE_DIR/state.json"
+          git show FETCH_HEAD:analytics.json > "$ANALYTICS_STATE_DIR/analytics.json"
+      - name: Read finalized on-chain history
+        id: worker
+        run: npm start
+        env:
+          # The public endpoints need no account or key. Optional secrets select a faster provider.
+          ANALYTICS_RPC_URL: ${{ secrets.ANALYTICS_RPC_URL || 'https://mainnet.base.org' }}
+          # The public Alchemy endpoint allows 100-block log ranges. The range here overrides the one
+          # saved in the checkpoint by an earlier provider.
+          ANALYTICS_LOG_RPC_URL: ${{ secrets.ANALYTICS_LOG_RPC_URL || 'https://base-mainnet.g.alchemy.com/public' }}
+          ANALYTICS_LOG_RANGE: ${{ vars.ANALYTICS_LOG_RANGE || '100' }}
+          ANALYTICS_RPC_INTERVAL_MS: ${{ vars.ANALYTICS_RPC_INTERVAL_MS || '250' }}
+          # A day is 432,000 blocks: about 19 minutes at 100-block ranges and 250 ms pacing.
+          ANALYTICS_MAX_SECONDS: '1500'
+          ANALYTICS_MAX_REQUESTS: '20000'
+      # The checkpoint is handed over even when the worker stopped early, so progress is kept.
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: always() && steps.restore.outcome == 'success' && steps.worker.outcome != 'skipped'
+        with:
+          name: analytics-data
+          path: |
+            ${{ env.ANALYTICS_STATE_DIR }}/state.json
+            ${{ env.ANALYTICS_STATE_DIR }}/analytics.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  # The only job that can write, and it runs no dependency code: it checks the two files and
+  # commits them to the data branch.
+  publish:
+    needs: index
+    if: always() && github.ref == 'refs/heads/main' && needs.index.result != 'skipped' && needs.index.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          path: code
+          sparse-checkout: publish-check.mjs
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        id: download
+        continue-on-error: true
+        with:
+          name: analytics-data
+          path: incoming
+      - name: Publish to the data branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ ! -s incoming/state.json ]; then
+            echo 'The worker handed over no checkpoint. Nothing to publish.'
+            exit 0
+          fi
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"
+          status=0
+          git ls-remote --exit-code --heads "$remote" data > /dev/null || status=$?
+          if [ "$status" -eq 0 ]; then
+            git clone --quiet --depth 1 --branch data "$remote" data
+          elif [ "$status" -eq 2 ]; then
+            git init --quiet --initial-branch data data
+            git -C data remote add origin "$remote"
+          else
+            exit "$status"
+          fi
+          # Refuses anything that is not the two expected files, moves backwards, or is malformed.
+          node code/publish-check.mjs incoming data
+          git -C data add state.json analytics.json
+          if git -C data diff --cached --quiet; then
+            echo 'No change since the last run.'
+            exit 0
+          fi
+          git -C data config user.name 'github-actions[bot]'
+          git -C data config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C data commit --quiet -m 'Update finalized OBN analytics'
+          # A plain push: it fails rather than overwrite if the branch moved meanwhile.
+          git -C data push --quiet origin HEAD:refs/heads/data
+          echo "Published $(git -C data rev-parse HEAD)"
