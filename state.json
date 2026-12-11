@@ -4,8 +4,8 @@
   "contract": "0x2C4Bd5B2a48a76f288d7F2DB23aFD3a03b9E7cD2",
   "governance": "0x1135d5fEA8098b09b4ED3AFbfFDc7B248359D270",
   "startBlock": 35165256,
-  "cursor": 68424034,
-  "blockHash": "0x6d1baa851dbef819bf01fc02a86222e951a1301182c9b9ec4ea9c000406c1049",
+  "cursor": 68790835,
+  "blockHash": "0xd4af18b7a047ba7360223b435dd349ec641694e3be5ab6cce787561f0d6b3e4f",
   "balances": {
     "0:0x750ef1d7a0b4ab1c97b7a623d7917cceb5ea779c": "1000000000000000000000000",
     "1:0xe04063602b8b6b5d3526e6af873d2a4777e12d92": "1000000000000000000000000",
@@ -355,7 +355,7 @@
     "10:0x0cb1d49dd4f234e9aba41bb8c1b8951918bf604c": "500000000000000000000000",
     "8:0x07199f6c6bef828f9464286a4a7a19d251f509c6": "10000000000000000000000"
   },
-  "contributed": "940860856627236277664638",
+  "contributed": "940867358594700595264638",
   "charityWallets": {
     "0": "0x750ef1d7a0b4ab1c97b7a623d7917cceb5ea779c",
     "1": "0xe04063602b8b6b5d3526e6af873d2a4777e12d92",
@@ -2219,6 +2219,10 @@
         {
           "day": "2026-12-09",
           "activeStakers": 35
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 35
         }
       ]
     },
@@ -4068,6 +4072,10 @@
         },
         {
           "day": "2026-12-09",
+          "activeStakers": 20
+        },
+        {
+          "day": "2026-12-10",
           "activeStakers": 20
         }
       ]
@@ -5919,6 +5927,10 @@
         {
           "day": "2026-12-09",
           "activeStakers": 18
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 18
         }
       ]
     },
@@ -7769,6 +7781,10 @@
         {
           "day": "2026-12-09",
           "activeStakers": 27
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 27
         }
       ]
     },
@@ -9618,6 +9634,10 @@
         },
         {
           "day": "2026-12-09",
+          "activeStakers": 29
+        },
+        {
+          "day": "2026-12-10",
           "activeStakers": 29
         }
       ]
@@ -11470,6 +11490,10 @@
         {
           "day": "2026-12-09",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 30
         }
       ]
     },
@@ -13320,11 +13344,15 @@
         {
           "day": "2026-12-09",
           "activeStakers": 23
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 23
         }
       ]
     },
     "7": {
-      "contributions": "68531118165811667246110",
+      "contributions": "68537029045324683246110",
       "seedClaims": "32056461164640000000000",
       "annualAwards": "0",
       "wallets": [
@@ -15169,6 +15197,10 @@
         },
         {
           "day": "2026-12-09",
+          "activeStakers": 30
+        },
+        {
+          "day": "2026-12-10",
           "activeStakers": 30
         }
       ]
@@ -17020,6 +17052,10 @@
         {
           "day": "2026-12-09",
           "activeStakers": 88
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 88
         }
       ]
     },
@@ -18662,6 +18698,10 @@
         {
           "day": "2026-12-09",
           "activeStakers": 28
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 28
         }
       ]
     },
@@ -19748,12 +19788,16 @@
         {
           "day": "2026-12-09",
           "activeStakers": 19
+        },
+        {
+          "day": "2026-12-10",
+          "activeStakers": 19
         }
       ]
     }
   },
   "annualCycles": {},
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "rows": [
     {
       "day": "2025-09-06",
@@ -22514,6 +22558,12 @@
       "activeStakers": 208,
       "totalStaked": 200632335.51318642,
       "totalContributed": 940860.8566272362
+    },
+    {
+      "day": "2026-12-10",
+      "activeStakers": 208,
+      "totalStaked": 200632335.51318642,
+      "totalContributed": 940867.3585947006
     }
   ],
   "logRange": 100,
