@@ -2,9 +2,9 @@
   "schema": 1,
   "chainId": 8453,
   "contract": "0x2C4Bd5B2a48a76f288d7F2DB23aFD3a03b9E7cD2",
-  "generatedAt": "2026-12-12T23:39:48.049Z",
-  "throughBlock": 69631668,
-  "throughTimestamp": "2026-12-12T23:05:09.000Z",
+  "generatedAt": "2026-12-13T23:25:55.581Z",
+  "throughBlock": 70060035,
+  "throughTimestamp": "2026-12-13T22:53:02.000Z",
   "definitions": {
     "activeStakers": "Distinct wallets with positive stake across all pools, including nonprofit bootstrap stakes.",
     "totalStaked": "OBN currently staked across all pools.",
@@ -2788,11 +2788,17 @@
       "activeStakers": 208,
       "totalStaked": 200632335.51318642,
       "totalContributed": 940867.5178914631
+    },
+    {
+      "day": "2026-12-13",
+      "activeStakers": 208,
+      "totalStaked": 201220915.5298997,
+      "totalContributed": 941048.0008066955
     }
   ],
   "pools": {
     "0": {
-      "contributions": 43207.155092786,
+      "contributions": 43215.073459092004,
       "seedClaims": 32059.1902312,
       "annualAwards": 0,
       "rows": [
@@ -4647,11 +4653,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 35
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 35
         }
       ]
     },
     "1": {
-      "contributions": 13414.45296668361,
+      "contributions": 13422.371332989609,
       "seedClaims": 32057.71687272,
       "annualAwards": 0,
       "rows": [
@@ -6506,11 +6516,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 20
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 20
         }
       ]
     },
     "2": {
-      "contributions": 33631.86828993812,
+      "contributions": 33639.78665624412,
       "seedClaims": 32057.51595024,
       "annualAwards": 0,
       "rows": [
@@ -8365,11 +8379,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 18
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 18
         }
       ]
     },
     "3": {
-      "contributions": 14698.958933918919,
+      "contributions": 14788.63873180484,
       "seedClaims": 32057.24242864,
       "annualAwards": 0,
       "rows": [
@@ -10224,11 +10242,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 27
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 27
         }
       ]
     },
     "4": {
-      "contributions": 106485.55927766612,
+      "contributions": 106493.47764397111,
       "seedClaims": 32057.11971528,
       "annualAwards": 0,
       "rows": [
@@ -12083,11 +12105,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 29
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 29
         }
       ]
     },
     "5": {
-      "contributions": 83725.04765153899,
+      "contributions": 83732.96601784299,
       "seedClaims": 32026.84875808,
       "annualAwards": 0,
       "rows": [
@@ -13942,11 +13968,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 30
         }
       ]
     },
     "6": {
-      "contributions": 17122.404056991458,
+      "contributions": 17130.32242329646,
       "seedClaims": 32056.67881592,
       "annualAwards": 0,
       "rows": [
@@ -15801,11 +15831,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 23
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 23
         }
       ]
     },
     "7": {
-      "contributions": 68537.1738605634,
+      "contributions": 68542.6683176884,
       "seedClaims": 32056.46116464,
       "annualAwards": 0,
       "rows": [
@@ -17660,11 +17694,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 30
         }
       ]
     },
     "8": {
-      "contributions": 35011.210628062334,
+      "contributions": 35019.12899436533,
       "seedClaims": 32032.1478268,
       "annualAwards": 0,
       "rows": [
@@ -19519,11 +19557,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 88
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 88
         }
       ]
     },
     "9": {
-      "contributions": 14018.397437858981,
+      "contributions": 14026.31580416498,
       "seedClaims": 19487.20596328,
       "annualAwards": 0,
       "rows": [
@@ -21170,11 +21212,15 @@
         {
           "day": "2026-12-12",
           "activeStakers": 28
+        },
+        {
+          "day": "2026-12-13",
+          "activeStakers": 28
         }
       ]
     },
     "10": {
-      "contributions": 145529.03559004952,
+      "contributions": 145534.58978208152,
       "seedClaims": 0,
       "annualAwards": 0,
       "rows": [
@@ -22264,6 +22310,10 @@
         },
         {
           "day": "2026-12-12",
+          "activeStakers": 19
+        },
+        {
+          "day": "2026-12-13",
           "activeStakers": 19
         }
       ]
