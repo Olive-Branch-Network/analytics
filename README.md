@@ -105,3 +105,7 @@ node run.mjs
 ```
 
 Optionally set `ANALYTICS_LOG_RPC_URL` to a separate Base RPC for log requests while `ANALYTICS_RPC_URL` handles block headers and historical contract reads. Local runs default to the same provider. The daily workflow uses the Alchemy public Base endpoint for logs in 100-block ranges unless `ANALYTICS_LOG_RPC_URL` is set as an Actions secret. Contract and header reads still use `ANALYTICS_RPC_URL`. The workflow explicitly overrides the range saved in the checkpoint and allows 25 minutes of indexing within its 35-minute job timeout.
+
+## License
+
+The code and the published data are under the [MIT License](LICENSE).
