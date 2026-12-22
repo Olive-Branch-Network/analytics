@@ -2,9 +2,9 @@
   "schema": 1,
   "chainId": 8453,
   "contract": "0x2C4Bd5B2a48a76f288d7F2DB23aFD3a03b9E7cD2",
-  "generatedAt": "2026-12-21T17:33:04.880Z",
-  "throughBlock": 73408477,
-  "throughTimestamp": "2026-12-21T16:54:31.000Z",
+  "generatedAt": "2026-12-22T15:34:39.443Z",
+  "throughBlock": 73805953,
+  "throughTimestamp": "2026-12-22T14:59:26.000Z",
   "definitions": {
     "activeStakers": "Distinct wallets with positive stake across all pools, including nonprofit bootstrap stakes.",
     "totalStaked": "OBN currently staked across all pools.",
@@ -2842,6 +2842,12 @@
       "activeStakers": 208,
       "totalStaked": 201220915.5298997,
       "totalContributed": 1089357.952722695
+    },
+    {
+      "day": "2026-12-22",
+      "activeStakers": 208,
+      "totalStaked": 201220915.5298997,
+      "totalContributed": 1089357.952722695
     }
   ],
   "pools": {
@@ -4736,6 +4742,10 @@
         },
         {
           "day": "2026-12-21",
+          "activeStakers": 35
+        },
+        {
+          "day": "2026-12-22",
           "activeStakers": 35
         }
       ]
@@ -6632,6 +6642,10 @@
         {
           "day": "2026-12-21",
           "activeStakers": 20
+        },
+        {
+          "day": "2026-12-22",
+          "activeStakers": 20
         }
       ]
     },
@@ -8526,6 +8540,10 @@
         },
         {
           "day": "2026-12-21",
+          "activeStakers": 18
+        },
+        {
+          "day": "2026-12-22",
           "activeStakers": 18
         }
       ]
@@ -10422,6 +10440,10 @@
         {
           "day": "2026-12-21",
           "activeStakers": 27
+        },
+        {
+          "day": "2026-12-22",
+          "activeStakers": 27
         }
       ]
     },
@@ -12316,6 +12338,10 @@
         },
         {
           "day": "2026-12-21",
+          "activeStakers": 29
+        },
+        {
+          "day": "2026-12-22",
           "activeStakers": 29
         }
       ]
@@ -14212,6 +14238,10 @@
         {
           "day": "2026-12-21",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-22",
+          "activeStakers": 30
         }
       ]
     },
@@ -16106,6 +16136,10 @@
         },
         {
           "day": "2026-12-21",
+          "activeStakers": 23
+        },
+        {
+          "day": "2026-12-22",
           "activeStakers": 23
         }
       ]
@@ -18002,6 +18036,10 @@
         {
           "day": "2026-12-21",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-22",
+          "activeStakers": 30
         }
       ]
     },
@@ -19897,6 +19935,10 @@
         {
           "day": "2026-12-21",
           "activeStakers": 88
+        },
+        {
+          "day": "2026-12-22",
+          "activeStakers": 88
         }
       ]
     },
@@ -21584,6 +21626,10 @@
         {
           "day": "2026-12-21",
           "activeStakers": 28
+        },
+        {
+          "day": "2026-12-22",
+          "activeStakers": 28
         }
       ]
     },
@@ -22714,6 +22760,10 @@
         },
         {
           "day": "2026-12-21",
+          "activeStakers": 19
+        },
+        {
+          "day": "2026-12-22",
           "activeStakers": 19
         }
       ]
