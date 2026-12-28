@@ -4,8 +4,8 @@
   "contract": "0x2C4Bd5B2a48a76f288d7F2DB23aFD3a03b9E7cD2",
   "governance": "0x1135d5fEA8098b09b4ED3AFbfFDc7B248359D270",
   "startBlock": 35165256,
-  "cursor": 75958268,
-  "blockHash": "0x7d58a3449a314f0c88bdc97f20654fcb669f840f2d3967f1301ac6cb8fba949d",
+  "cursor": 76443863,
+  "blockHash": "0x20ec2cd86b1bd5e95c813b82337ef99578074c3328b01de1babe70fa5b9a0e79",
   "balances": {
     "0:0x750ef1d7a0b4ab1c97b7a623d7917cceb5ea779c": "1000000000000000000000000",
     "1:0xe04063602b8b6b5d3526e6af873d2a4777e12d92": "1000000000000000000000000",
@@ -2288,6 +2288,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 35
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 35
         }
       ]
     },
@@ -4205,6 +4209,10 @@
         },
         {
           "day": "2026-12-26",
+          "activeStakers": 20
+        },
+        {
+          "day": "2026-12-27",
           "activeStakers": 20
         }
       ]
@@ -6124,6 +6132,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 18
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 18
         }
       ]
     },
@@ -8042,6 +8054,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 27
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 27
         }
       ]
     },
@@ -9959,6 +9975,10 @@
         },
         {
           "day": "2026-12-26",
+          "activeStakers": 29
+        },
+        {
+          "day": "2026-12-27",
           "activeStakers": 29
         }
       ]
@@ -11879,6 +11899,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 30
         }
       ]
     },
@@ -13796,6 +13820,10 @@
         },
         {
           "day": "2026-12-26",
+          "activeStakers": 23
+        },
+        {
+          "day": "2026-12-27",
           "activeStakers": 23
         }
       ]
@@ -15715,6 +15743,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 30
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 30
         }
       ]
     },
@@ -17633,6 +17665,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 89
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 89
         }
       ]
     },
@@ -19343,6 +19379,10 @@
         {
           "day": "2026-12-26",
           "activeStakers": 28
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 28
         }
       ]
     },
@@ -20497,12 +20537,16 @@
         {
           "day": "2026-12-26",
           "activeStakers": 19
+        },
+        {
+          "day": "2026-12-27",
+          "activeStakers": 19
         }
       ]
     }
   },
   "annualCycles": {},
-  "day": "2026-12-27",
+  "day": "2026-12-28",
   "rows": [
     {
       "day": "2025-09-06",
@@ -23362,6 +23406,12 @@
     },
     {
       "day": "2026-12-26",
+      "activeStakers": 208,
+      "totalStaked": 212199815.5298997,
+      "totalContributed": 1102963.0781221704
+    },
+    {
+      "day": "2026-12-27",
       "activeStakers": 208,
       "totalStaked": 212199815.5298997,
       "totalContributed": 1102963.0781221704
