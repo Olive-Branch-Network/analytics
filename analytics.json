@@ -2,9 +2,9 @@
   "schema": 1,
   "chainId": 8453,
   "contract": "0x2C4Bd5B2a48a76f288d7F2DB23aFD3a03b9E7cD2",
-  "generatedAt": "2026-12-29T02:56:59.404Z",
-  "throughBlock": 76605218,
-  "throughTimestamp": "2026-12-29T02:30:19.000Z",
+  "generatedAt": "2026-12-29T16:07:29.464Z",
+  "throughBlock": 76841369,
+  "throughTimestamp": "2026-12-29T15:37:29.000Z",
   "definitions": {
     "activeStakers": "Distinct wallets with positive stake across all pools, including nonprofit bootstrap stakes.",
     "totalStaked": "OBN currently staked across all pools.",
@@ -2888,8 +2888,8 @@
     {
       "day": "2026-12-29",
       "activeStakers": 208,
-      "totalStaked": 212199815.5298997,
-      "totalContributed": 1103008.5528811153
+      "totalStaked": 212199835.5298997,
+      "totalContributed": 1103148.2517298907
     }
   ],
   "pools": {
@@ -10602,7 +10602,7 @@
       ]
     },
     "4": {
-      "contributions": 112925.43100753907,
+      "contributions": 112967.7043587378,
       "seedClaims": 32057.11971528,
       "annualAwards": 0,
       "rows": [
@@ -12529,7 +12529,7 @@
       ]
     },
     "5": {
-      "contributions": 129950.79668310228,
+      "contributions": 129993.0700716127,
       "seedClaims": 32026.84875808,
       "annualAwards": 0,
       "rows": [
@@ -16383,7 +16383,7 @@
       ]
     },
     "7": {
-      "contributions": 78130.03940207855,
+      "contributions": 78130.31411002175,
       "seedClaims": 32056.46116464,
       "annualAwards": 0,
       "rows": [
@@ -18310,7 +18310,7 @@
       ]
     },
     "8": {
-      "contributions": 41467.26292134027,
+      "contributions": 41467.53827807526,
       "seedClaims": 32032.1478268,
       "annualAwards": 0,
       "rows": [
@@ -21956,7 +21956,7 @@
       ]
     },
     "10": {
-      "contributions": 193252.60753759046,
+      "contributions": 193294.5096866352,
       "seedClaims": 0,
       "annualAwards": 0,
       "rows": [
